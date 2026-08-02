@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Craft Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#">DigitalCraft</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="navLinks">
+          Menu
+        </button>
+        <nav id="navLinks" class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-layout">
+      <section class="hero section-hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Creative Web Interface</p>
+            <h1>THE FUTURE OF DIGITAL CRAFT</h1>
+            <p class="lead">
+              Design is an iterative process that blends precision with empathy.
+            </p>
+            <a class="cta" href="#contact">Start a Project</a>
+          </div>
+          <aside class="hero-card">
+            <h2>Why this UI works</h2>
+            <ul>
+              <li>Readable typography with clear hierarchy</li>
+              <li>Mobile-first responsive layout</li>
+              <li>Clean components with balanced spacing</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section id="services" class="section section-services">
+        <div class="container">
+          <h2>Services</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>UI Design</h3>
+              <p>Simple, elegant interfaces focused on clarity and usability.</p>
+            </article>
+            <article class="card">
+              <h3>Responsive Builds</h3>
+              <p>Layouts that adapt smoothly across phones, tablets, and desktop.</p>
+            </article>
+            <article class="card">
+              <h3>Frontend Basics</h3>
+              <p>Solid HTML, CSS, and JavaScript foundations for maintainable work.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section section-work">
+        <div class="container">
+          <h2>Recent Work</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Landing Page Refresh</h3>
+              <p>Modernized visual hierarchy and improved mobile readability.</p>
+            </article>
+            <article class="card">
+              <h3>Portfolio UI</h3>
+              <p>Built reusable card layouts with responsive breakpoints.</p>
+            </article>
+            <article class="card">
+              <h3>Contact Experience</h3>
+              <p>Added simple client-side validation for smoother form feedback.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-soft section-contact">
+        <div class="container">
+          <h2>Contact</h2>
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              Name
+              <input id="name" name="name" type="text" required />
+            </label>
+            <label>
+              Email
+              <input id="email" name="email" type="email" required />
+            </label>
+            <label>
+              Message
+              <textarea id="message" name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit">Send Message</button>
+            <p id="formStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> DigitalCraft. Built with HTML, CSS, and JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

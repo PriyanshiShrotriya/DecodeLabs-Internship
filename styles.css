@@ -1,0 +1,288 @@
+:root {
+  --mocha-mousse: #8a6f61;
+  --ethereal-blue: #8ea8d6;
+  --moonlit-grey: #5f6673;
+  --surface: #ffffff;
+  --background: #f7f8fb;
+  --shadow: rgba(38, 44, 56, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", "Open Sans", Arial, sans-serif;
+  font-size: clamp(0.96rem, 0.3vw + 0.9rem, 1.06rem);
+  color: var(--moonlit-grey);
+  background: var(--background);
+  line-height: 1.6;
+  display: grid;
+  min-height: 100vh;
+  grid-template-rows: auto 1fr auto;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+.brand {
+  margin-top: 0;
+  font-family: "Montserrat", "Inter", "Segoe UI", sans-serif;
+  color: #202530;
+}
+
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid #e8eaf0;
+}
+
+.page-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "hero"
+    "services"
+    "work"
+    "contact";
+  gap: 0.25rem;
+}
+
+.nav-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 68px;
+}
+
+.brand {
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+.nav-links {
+  position: absolute;
+  top: 68px;
+  left: 0;
+  right: 0;
+  display: none;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.9rem 4%;
+  background: var(--surface);
+  border-bottom: 1px solid #e8eaf0;
+}
+
+.nav-links.open {
+  display: flex;
+}
+
+.nav-links a {
+  color: var(--moonlit-grey);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: var(--ethereal-blue);
+  color: #13233f;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.hero {
+  grid-area: hero;
+  padding: 2.8rem 0 2rem;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.eyebrow {
+  margin-bottom: 0.6rem;
+  color: var(--mocha-mousse);
+  font-weight: 500;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 6.2vw, 3.5rem);
+  line-height: 1.1;
+  margin-bottom: 0.9rem;
+}
+
+h2 {
+  font-size: clamp(1.35rem, 2.2vw, 2rem);
+}
+
+h3 {
+  font-size: clamp(1.05rem, 1.2vw, 1.25rem);
+}
+
+.lead {
+  max-width: 62ch;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  background: var(--mocha-mousse);
+  color: #fff;
+  text-decoration: none;
+  padding: 0.75rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.hero-card,
+.card,
+.contact-form {
+  background: var(--surface);
+  border-radius: 14px;
+  box-shadow: 0 10px 24px var(--shadow);
+}
+
+.hero-card {
+  padding: 1.25rem;
+  border-top: 4px solid var(--ethereal-blue);
+}
+
+.hero-card ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.section {
+  padding: 2rem 0 3rem;
+}
+
+.section-services {
+  grid-area: services;
+}
+
+.section-work {
+  grid-area: work;
+}
+
+.section-soft {
+  background: #eef2fb;
+}
+
+.section-contact {
+  grid-area: contact;
+}
+
+.cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+.card {
+  padding: 1rem;
+}
+
+.contact-form {
+  max-width: 620px;
+  padding: 1rem;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.85rem;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-top: 0.35rem;
+  border: 1px solid #cfd6e5;
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  font: inherit;
+}
+
+.contact-form button {
+  border: 0;
+  background: var(--ethereal-blue);
+  color: #0f2242;
+  font-weight: 600;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#formStatus {
+  min-height: 1.2em;
+  margin: 0.7rem 0 0;
+  font-weight: 500;
+}
+
+.site-footer {
+  padding: 1rem 0 2rem;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  .nav-links {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding: 0;
+    border-bottom: 0;
+  }
+
+  .hero-grid,
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero {
+    padding: 3.4rem 0 2.4rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+      "hero hero"
+      "services work"
+      "contact contact";
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 1.5rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
